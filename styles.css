@@ -3,9 +3,9 @@
 :root{
   --bg:#09090b;--bg-2:#111114;--panel:#151519;--panel-solid:#151519;
   --line:rgba(220,224,232,.13);--line-strong:rgba(220,224,232,.3);
-  --cyan:#ff3348;--violet:#b80f24;--red:#ff3348;--green:#3dffab;
+  --cyan:#3d95ff;--violet:#0a47b8;--red:#3d95ff;--green:#3dffab;
   --text:#f4f4f6;--dim:#b4b6bf;--dim-2:#8b8d96;
-  --grad-neon:linear-gradient(#d3142b,#d3142b);--grad-title:linear-gradient(#f4f4f6,#f4f4f6);--grad-red:var(--grad-neon);
+  --grad-neon:linear-gradient(#0f62e6,#0f62e6);--grad-title:linear-gradient(#f4f4f6,#f4f4f6);--grad-red:var(--grad-neon);
   --r-sm:4px;--r-md:6px;--r-lg:8px;
   --shadow:0 20px 50px -20px #000;--ease:cubic-bezier(.22,1,.36,1);
 }
@@ -45,7 +45,7 @@ header.scrolled{padding-block:10px;background:var(--bg);border-color:var(--line)
 .brand-text em{display:block;font:600 11px 'Figtree',sans-serif;letter-spacing:2px;color:var(--cyan)}
 #nav{display:flex;align-items:center;gap:4px}
 #nav a{padding:9px 14px;border-radius:999px;text-decoration:none;color:var(--dim);font:600 16px 'Figtree',sans-serif}
-#nav a:hover,#nav a.active{color:var(--text);background:rgba(255,51,72,.1)}
+#nav a:hover,#nav a.active{color:var(--text);background:rgba(61,149,255,.1)}
 #nav a.nav-cta{margin-left:12px;color:#fff;background:var(--grad-neon)}
 .nav-toggle{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:44px;height:44px;border-radius:var(--r-sm);background:var(--panel-solid);border:1px solid var(--line)}
 .nav-toggle span{width:18px;height:2px;background:var(--text);transition:.3s var(--ease)}
@@ -225,13 +225,13 @@ h1,h2,h3{font-weight:400;text-transform:uppercase}
 .tag{color:var(--text)}
 .hero-ctas{justify-content:flex-start}
 .hero-stats{justify-content:flex-start;align-self:stretch}
-.ticker{background:#d3142b;border:0}
+.ticker{background:#0f62e6;border:0}
 .ticker span,.ticker i{color:#fff}
 .ticker span{font-size:1.3rem}
 .sec-head h2{font-size:clamp(2.6rem,8vw,5.5rem);line-height:1}
 .bento-lg{border:0}
 .bento-lg h3{font-size:2.4rem}
-.bento-lg.sala{background:#b80f24}
+.bento-lg.sala{background:#0a47b8}
 .sala .card-desc,.sala .card-link{color:#fff}
 .sala .feature-list li{border-color:#ffffff55}
 #galeria{background:var(--bg-2)}
