@@ -216,7 +216,7 @@ body.no-scroll{overflow:hidden}
 /* Portada llamativa */
 h1,h2,h3{font-weight:400;text-transform:uppercase}
 .btn{font-weight:700}
-.hero{justify-content:flex-start;text-align:left;padding:120px 6vw 60px;background:linear-gradient(90deg,#09090b 30%,rgba(9,9,11,.55)),url("assets/galeria-4.jpg") center/cover}
+.hero{justify-content:flex-start;text-align:left;padding:120px 6vw 60px;background:linear-gradient(90deg,#09090b 30%,rgba(9,9,11,.55)),url("assets/fondo.jpg") center/cover}
 .hero-inner{align-items:flex-start;margin:0;max-width:760px}
 .logo-stage{padding:0 0 18px}
 .hero-logo{width:96px}
@@ -240,3 +240,4 @@ h1,h2,h3{font-weight:400;text-transform:uppercase}
 .g-item:hover img,.g-item:focus-visible img{filter:none}
 @media (hover:none){.g-item img{filter:none}}
 @media (max-width:560px){.hero-stats{gap:18px}.hero-stats b{font-size:1.4rem}.hero-ctas{align-items:stretch}}
+.hero-logo{width:min(160px,40vw)}
